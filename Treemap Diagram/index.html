@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css">
+    <title>TreeMap Diagram</title>
+  </head>
+  <body>
+    <a href="#">Video Game Data Set</a> |
+    <a href="#">Movies Data Set</a> |
+    <a href="#">Kickstarter Data Set</a>
+  <h1 id="title">Movie Sales</h1>
+  <div id="description">Top 100 Highest Grossing Movies Grouped By Genre</div>
+  <div class="main">
+  <div id="tooltip" class="data-tooltip" style="opacity: 0;"></div>
+  <div class="chart">
+  <svg id="treemap"></svg>
+  </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+  <script type="module" src="/main.js"></script>
+  </body>
+</html>
